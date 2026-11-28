@@ -1,0 +1,40 @@
+{
+  "id": "spokeo",
+  "name": "Spokeo",
+  "domain": "spokeo.com",
+  "sources": ["broker_list"],
+  "category": "people_search",
+  "evidence": [{ "type": "listing", "seen_at": "2026-01-10", "proof": "proof/2026-01-10_spokeo_listing.png" }],
+  "listing": {
+    "found": true,
+    "url": "https://www.spokeo.com/<listing-path>",
+    "matched_fields": ["name", "age", "city", "relatives"],
+    "first_seen": "2026-01-10",
+    "last_seen": "2026-01-10",
+    "relisted_at": []
+  },
+  "decision": "opt_out",
+  "decision_reason": "People-search listing showing age, city and relatives.",
+  "approved_by": "user",
+  "approved_at": "2026-01-11",
+  "actions": [
+    {
+      "id": "spokeo-1",
+      "type": "opt_out",
+      "law": null,
+      "method": "web_form",
+      "status": "completed",
+      "approval_ref": "batch-2#3",
+      "submitted_at": "2026-01-11",
+      "deadline": "2026-01-14",
+      "follow_up_at": "2026-01-17",
+      "extended_to": null,
+      "confirmation": "email verification passed",
+      "email_check": { "message_id": "<id>", "from_domain": "spokeo.com", "auth": "pass", "link_domain": "spokeo.com", "result": "passed", "user_ok": true },
+      "responses": [],
+      "proof": ["proof/2026-01-11_spokeo_form.png", "proof/2026-01-11_spokeo_confirmation.png", "proof/2026-01-13_spokeo_gone.png"],
+      "completed_at": "2026-01-13",
+      "notes": ""
+    }
+  ]
+}

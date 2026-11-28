@@ -1,0 +1,40 @@
+id,name,domain,category,parent,priority,opt_out_url,method,needs,typical_days,last_checked,http_status,notes
+ca-drop,California DROP (Delete Request and Opt-out Platform),privacy.ca.gov,registry_tool,,1,https://privacy.ca.gov/drop/,web_form,email_verification,45,2026-11-28,200,California residents only. One request reaches every California-registered data broker; brokers re-check every 45 days.
+optoutprescreen,OptOutPrescreen,optoutprescreen.com,credit_marketing,,1,https://www.optoutprescreen.com/,web_form,address,5,2026-11-28,200,"Stops prescreened credit and insurance offers (US). Online opt-out lasts 5 years; permanent needs a signed mail form. Asks for SSN optionally: leave it blank, the user decides."
+donotcall,National Do Not Call Registry,donotcall.gov,phone_marketing,,2,https://www.donotcall.gov/,web_form,email_verification,31,2026-11-28,200,US phone numbers. Free.
+dmachoice,DMAchoice,dmachoice.org,mail_marketing,,3,https://www.dmachoice.org/,account_required,email_verification;account,90,2026-11-28,200,Reduces marketing mail. May charge a small fee: never pay without the user deciding.
+spokeo,Spokeo,spokeo.com,people_search,,1,https://www.spokeo.com/optout,web_form,listing_url;email_verification,3,2026-11-28,200,Paste the listing URL; confirm by email link.
+whitepages,Whitepages,whitepages.com,people_search,,1,https://www.whitepages.com/suppression-requests,web_form,listing_url;phone_call,2,2026-11-28,200,Often asks for a phone verification call with a code: the user handles the code.
+beenverified,BeenVerified,beenverified.com,people_search,BeenVerified,1,https://www.beenverified.com/app/optout/search,web_form,email_verification,1,2026-11-28,403,One opt-out also covers sister brands under the same parent.
+peoplelooker,PeopleLooker,peoplelooker.com,people_search,BeenVerified,2,https://www.peoplelooker.com/svc/optout/search/,web_form,email_verification,1,2026-11-28,403,Same parent as BeenVerified; check whether the BeenVerified request already covers it.
+peoplesmart,PeopleSmart,peoplesmart.com,people_search,BeenVerified,2,https://www.peoplesmart.com/optout-go,web_form,email_verification,1,2026-11-28,200,Same parent as BeenVerified.
+peopleconnect,PeopleConnect suppression center,peopleconnect.us,suppression_portal,PeopleConnect,1,https://suppression.peopleconnect.us/login,web_form,email_verification,7,2026-11-28,200,"One suppression covers Intelius, TruthFinder, Instant Checkmate, US Search, ZabaSearch and others under the same parent."
+intelius,Intelius,intelius.com,people_search,PeopleConnect,1,https://www.intelius.com/opt-out,web_form,email_verification,7,2026-11-28,200,Routes to the PeopleConnect suppression center.
+truthfinder,TruthFinder,truthfinder.com,people_search,PeopleConnect,1,https://www.truthfinder.com/opt-out/,web_form,email_verification,7,2026-11-28,200,Routes to the PeopleConnect suppression center.
+instantcheckmate,Instant Checkmate,instantcheckmate.com,people_search,PeopleConnect,1,https://www.instantcheckmate.com/opt-out/,web_form,email_verification,7,2026-11-28,200,Routes to the PeopleConnect suppression center.
+ussearch,US Search,ussearch.com,people_search,PeopleConnect,2,https://www.ussearch.com/opt-out/,web_form,email_verification,7,2026-11-28,200,PeopleConnect brand.
+zabasearch,ZabaSearch,zabasearch.com,people_search,PeopleConnect,2,https://www.zabasearch.com/block_records/,web_form,email_verification,7,2026-11-28,403,PeopleConnect brand.
+mylife,MyLife,mylife.com,people_search,,1,https://www.mylife.com/ccpa/index.pubview,web_form,email_verification,10,2026-11-28,403,"Known for aggressive upsells; never pay. If the form fails, use the generic deletion request to its published privacy contact."
+radaris,Radaris,radaris.com,people_search,,1,https://radaris.com/control/privacy,web_form,listing_url;email_verification,2,2026-11-28,403,May push account creation; ask the user before creating one.
+peoplefinders,PeopleFinders,peoplefinders.com,people_search,,1,https://www.peoplefinders.com/opt-out,web_form,email_verification,3,2026-11-28,403,
+fastpeoplesearch,FastPeopleSearch,fastpeoplesearch.com,people_search,,1,https://www.fastpeoplesearch.com/removal,web_form,listing_url;captcha,3,2026-11-28,403,CAPTCHA: hand to the user.
+truepeoplesearch,TruePeopleSearch,truepeoplesearch.com,people_search,,1,https://www.truepeoplesearch.com/removal,web_form,listing_url;captcha,3,2026-11-28,403,CAPTCHA: hand to the user.
+thatsthem,That's Them,thatsthem.com,people_search,,2,https://thatsthem.com/optout,web_form,captcha,7,2026-11-28,403,
+usphonebook,USPhonebook,usphonebook.com,people_search,,2,https://www.usphonebook.com/opt-out,web_form,listing_url,2,2026-11-28,403,Matches on phone number.
+peekyou,PeekYou,peekyou.com,people_search,,2,https://www.peekyou.com/about/contact/optout/,web_form,listing_url;email_verification,7,2026-11-28,200,
+nuwber,Nuwber,nuwber.com,people_search,,2,https://nuwber.com/removal/link,web_form,listing_url;email_verification,2,2026-11-28,403,
+checkpeople,CheckPeople,checkpeople.com,people_search,,2,https://checkpeople.com/opt-out,web_form,email_verification,7,2026-11-28,200,
+searchpeoplefree,SearchPeopleFree,searchpeoplefree.com,people_search,,2,https://www.searchpeoplefree.com/opt-out,web_form,listing_url;email_verification,3,2026-11-28,200,
+clustrmaps,ClustrMaps,clustrmaps.com,people_search,,2,https://clustrmaps.com/bl/opt-out,web_form,listing_url,3,2026-11-28,,Page did not answer an automated check on 2026-11-28; confirm it loads in a browser before use.
+peoplesearchnow,PeopleSearchNow,peoplesearchnow.com,people_search,,2,https://www.peoplesearchnow.com/opt-out,web_form,listing_url;captcha,3,2026-11-28,403,
+advancedbackgroundchecks,Advanced Background Checks,advancedbackgroundchecks.com,people_search,,2,https://www.advancedbackgroundchecks.com/opt-out,web_form,listing_url;captcha,3,2026-11-28,200,
+cyberbackgroundchecks,CyberBackgroundChecks,cyberbackgroundchecks.com,people_search,,2,https://www.cyberbackgroundchecks.com/removal,web_form,listing_url;captcha,3,2026-11-28,403,
+smartbackgroundchecks,Smart Background Checks,smartbackgroundchecks.com,people_search,,3,https://www.smartbackgroundchecks.com/optout,web_form,listing_url,3,2026-11-28,200,
+familytreenow,FamilyTreeNow,familytreenow.com,people_search,,2,https://www.familytreenow.com/optout,web_form,listing_url;email_verification,2,2026-11-28,403,Shows relatives; only the user's own record is removed.
+infotracer,InfoTracer,infotracer.com,people_search,,3,https://infotracer.com/optout/,web_form,email_verification,7,2026-11-28,200,
+spydialer,Spy Dialer,spydialer.com,people_search,,3,https://www.spydialer.com/optout.aspx,web_form,phone,3,2026-11-28,200,Matches on phone number.
+neighborreport,Neighbor.report,neighbor.report,people_search,,3,https://neighbor.report/remove,web_form,listing_url,3,2026-11-28,403,
+usapeoplesearch,USA People Search,usa-people-search.com,people_search,,3,https://www.usa-people-search.com/manage,web_form,listing_url,3,2026-11-28,200,
+acxiom,Acxiom,acxiom.com,marketing_broker,,1,https://isapps.acxiom.com/optout/optout.aspx,web_form,email_verification,30,2026-11-28,200,Large marketing data broker. Also send a state-law deletion request where the law applies.
+epsilon,Epsilon,epsilon.com,marketing_broker,,1,https://legal.epsilon.com/dsr/,web_form,email_verification,45,2026-11-28,200,Marketing data broker. Supports deletion and opt-out requests.
+lexisnexis,LexisNexis Risk Solutions,lexisnexis.com,risk_broker,,2,https://optout.lexisnexis.com/,web_form,email_verification,30,2026-11-28,200,"Opt-out is limited by law for some data (credit, fraud, insurance). Never upload an ID; if asked, stop and tell the user."

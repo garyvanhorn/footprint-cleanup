@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "run_id": "{{RUN_ID}}",
+  "started_at": "{{DATE}}",
+  "updated_at": "{{DATE}}",
+  "mode": "full",
+  "phase": "map",
+  "batch_size": 10,
+  "last_scan_at": null,
+  "next_rescan_at": null,
+  "subject": {
+    "full_name": "",
+    "other_names": [],
+    "cities": [],
+    "age_or_birth_year": null,
+    "emails_in_scope": [],
+    "phones_in_scope": [],
+    "jurisdiction": { "country": "", "state": "" },
+    "acting_for": null
+  },
+  "tools": { "mailbox": [], "browser": false, "password_manager": false, "scheduler": null },
+  "companies": [],
+  "hardening": [],
+  "breaches": [],
+  "suspicious_emails": []
+}

@@ -1,0 +1,14 @@
+# Run folders hold personal data. Keep them outside the repo; these lines are a backstop.
+footprint-cleanup-run/
+runs/
+run/
+proof/*
+!examples/sample-run/proof/
+examples/sample-run/proof/*
+!examples/sample-run/proof/.gitkeep
+state.json.tmp
+*.local.*
+.env
+.env.*
+.DS_Store
+node_modules/

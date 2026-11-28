@@ -1,0 +1,844 @@
+{
+  "version": 1,
+  "updated": "2026-11-28",
+  "note": "Opt-out pages change often. Before using an entry, confirm the page loads on the broker domain listed here. Never upload an ID or pay. redirects_to = the parent portal a brand hands off to (expected). needs values: listing_url, email_verification, phone_call, phone, captcha, account, address.",
+  "brokers": [
+    {
+      "id": "ca-drop",
+      "name": "California DROP (Delete Request and Opt-out Platform)",
+      "domain": "privacy.ca.gov",
+      "category": "registry_tool",
+      "parent": null,
+      "priority": 1,
+      "opt_out_url": "https://privacy.ca.gov/drop/",
+      "method": "web_form",
+      "needs": [
+        "email_verification"
+      ],
+      "typical_days": 45,
+      "notes": "California residents only. One request reaches every California-registered data broker; brokers re-check every 45 days.",
+      "check": {
+        "last_checked": "2026-11-28",
+        "http_status": 200,
+        "final_domain": "privacy.ca.gov",
+        "verdict": "ok"
+      }
+    },
+    {
+      "id": "optoutprescreen",
+      "name": "OptOutPrescreen",
+      "domain": "optoutprescreen.com",
+      "category": "credit_marketing",
+      "parent": null,
+      "priority": 1,
+      "opt_out_url": "https://www.optoutprescreen.com/",
+      "method": "web_form",
+      "needs": [
+        "address"
+      ],
+      "typical_days": 5,
+      "notes": "Stops prescreened credit and insurance offers (US). Online opt-out lasts 5 years; permanent needs a signed mail form. Asks for SSN optionally: leave it blank, the user decides.",
+      "check": {
+        "last_checked": "2026-11-28",
+        "http_status": 200,
+        "final_domain": "www.optoutprescreen.com",
+        "verdict": "ok"
+      }
+    },
+    {
+      "id": "donotcall",
+      "name": "National Do Not Call Registry",
+      "domain": "donotcall.gov",
+      "category": "phone_marketing",
+      "parent": null,
+      "priority": 2,
+      "opt_out_url": "https://www.donotcall.gov/",
+      "method": "web_form",
+      "needs": [
+        "email_verification"
+      ],
+      "typical_days": 31,
+      "notes": "US phone numbers. Free.",
+      "check": {
+        "last_checked": "2026-11-28",
+        "http_status": 200,
+        "final_domain": "www.donotcall.gov",
+        "verdict": "ok"
+      }
+    },
+    {
+      "id": "dmachoice",
+      "name": "DMAchoice",
+      "domain": "dmachoice.org",
+      "category": "mail_marketing",
+      "parent": null,
+      "priority": 3,
+      "opt_out_url": "https://www.dmachoice.org/",
+      "method": "account_required",
+      "needs": [
+        "email_verification",
+        "account"
+      ],
+      "typical_days": 90,
+      "notes": "Reduces marketing mail. May charge a small fee: never pay without the user deciding.",
+      "check": {
+        "last_checked": "2026-11-28",
+        "http_status": 200,
+        "final_domain": "www.dmachoice.org",
+        "verdict": "ok"
+      }
+    },
+    {
+      "id": "spokeo",
+      "name": "Spokeo",
+      "domain": "spokeo.com",
+      "category": "people_search",
+      "parent": null,
+      "priority": 1,
+      "opt_out_url": "https://www.spokeo.com/optout",
+      "method": "web_form",
+      "needs": [
+        "listing_url",
+        "email_verification"
+      ],
+      "typical_days": 3,
+      "notes": "Paste the listing URL; confirm by email link.",
+      "check": {
+        "last_checked": "2026-11-28",
+        "http_status": 200,
+        "final_domain": "www.spokeo.com",
+        "verdict": "ok"
+      }
+    },
+    {
+      "id": "whitepages",
+      "name": "Whitepages",
+      "domain": "whitepages.com",
+      "category": "people_search",
+      "parent": null,
+      "priority": 1,
+      "opt_out_url": "https://www.whitepages.com/suppression-requests",
+      "method": "web_form",
+      "needs": [
+        "listing_url",
+        "phone_call"
+      ],
+      "typical_days": 2,
+      "notes": "Often asks for a phone verification call with a code: the user handles the code.",
+      "check": {
+        "last_checked": "2026-11-28",
+        "http_status": 200,
+        "final_domain": "www.whitepages.com",
+        "verdict": "ok"
+      }
+    },
+    {
+      "id": "beenverified",
+      "name": "BeenVerified",
+      "domain": "beenverified.com",
+      "category": "people_search",
+      "parent": "BeenVerified",
+      "priority": 1,
+      "opt_out_url": "https://www.beenverified.com/app/optout/search",
+      "method": "web_form",
+      "needs": [
+        "email_verification"
+      ],
+      "typical_days": 1,
+      "notes": "One opt-out also covers sister brands under the same parent.",
+      "check": {
+        "last_checked": "2026-11-28",
+        "http_status": 403,
+        "final_domain": "www.beenverified.com",
+        "verdict": "bot_blocked"
+      }
+    },
+    {
+      "id": "peoplelooker",
+      "name": "PeopleLooker",
+      "domain": "peoplelooker.com",
+      "category": "people_search",
+      "parent": "BeenVerified",
+      "priority": 2,
+      "opt_out_url": "https://www.peoplelooker.com/svc/optout/search/",
+      "method": "web_form",
+      "needs": [
+        "email_verification"
+      ],
+      "typical_days": 1,
+      "notes": "Same parent as BeenVerified; check whether the BeenVerified request already covers it.",
+      "check": {
+        "last_checked": "2026-11-28",
+        "http_status": 403,
+        "final_domain": "www.peoplelooker.com",
+        "verdict": "bot_blocked"
+      }
+    },
+    {
+      "id": "peoplesmart",
+      "name": "PeopleSmart",
+      "domain": "peoplesmart.com",
+      "category": "people_search",
+      "parent": "BeenVerified",
+      "priority": 2,
+      "opt_out_url": "https://www.peoplesmart.com/optout-go",
+      "method": "web_form",
+      "needs": [
+        "email_verification"
+      ],
+      "typical_days": 1,
+      "notes": "Same parent as BeenVerified.",
+      "check": {
+        "last_checked": "2026-11-28",
+        "http_status": 200,
+        "final_domain": "www.peoplesmart.com",
+        "verdict": "ok"
+      }
+    },
+    {
+      "id": "peopleconnect",
+      "name": "PeopleConnect suppression center",
+      "domain": "peopleconnect.us",
+      "category": "suppression_portal",
+      "parent": "PeopleConnect",
+      "priority": 1,
+      "opt_out_url": "https://suppression.peopleconnect.us/login",
+      "method": "web_form",
+      "needs": [
+        "email_verification"
+      ],
+      "typical_days": 7,
+      "notes": "One suppression covers Intelius, TruthFinder, Instant Checkmate, US Search, ZabaSearch and others under the same parent.",
+      "check": {
+        "last_checked": "2026-11-28",
+        "http_status": 200,
+        "final_domain": "suppression.peopleconnect.us",
+        "verdict": "ok"
+      }
+    },
+    {
+      "id": "intelius",
+      "name": "Intelius",
+      "domain": "intelius.com",
+      "category": "people_search",
+      "parent": "PeopleConnect",
+      "priority": 1,
+      "opt_out_url": "https://www.intelius.com/opt-out",
+      "method": "web_form",
+      "needs": [
+        "email_verification"
+      ],
+      "typical_days": 7,
+      "notes": "Routes to the PeopleConnect suppression center.",
+      "check": {
+        "last_checked": "2026-11-28",
+        "http_status": 200,
+        "final_domain": "suppression.peopleconnect.us",
+        "verdict": "ok"
+      },
+      "redirects_to": "peopleconnect.us"
+    },
+    {
+      "id": "truthfinder",
+      "name": "TruthFinder",
+      "domain": "truthfinder.com",
+      "category": "people_search",
+      "parent": "PeopleConnect",
+      "priority": 1,
+      "opt_out_url": "https://www.truthfinder.com/opt-out/",
+      "method": "web_form",
+      "needs": [
+        "email_verification"
+      ],
+      "typical_days": 7,
+      "notes": "Routes to the PeopleConnect suppression center.",
+      "check": {
+        "last_checked": "2026-11-28",
+        "http_status": 200,
+        "final_domain": "suppression.peopleconnect.us",
+        "verdict": "ok"
+      },
+      "redirects_to": "peopleconnect.us"
+    },
+    {
+      "id": "instantcheckmate",
+      "name": "Instant Checkmate",
+      "domain": "instantcheckmate.com",
+      "category": "people_search",
+      "parent": "PeopleConnect",
+      "priority": 1,
+      "opt_out_url": "https://www.instantcheckmate.com/opt-out/",
+      "method": "web_form",
+      "needs": [
+        "email_verification"
+      ],
+      "typical_days": 7,
+      "notes": "Routes to the PeopleConnect suppression center.",
+      "check": {
+        "last_checked": "2026-11-28",
+        "http_status": 200,
+        "final_domain": "suppression.peopleconnect.us",
+        "verdict": "ok"
+      },
+      "redirects_to": "peopleconnect.us"
+    },
+    {
+      "id": "ussearch",
+      "name": "US Search",
+      "domain": "ussearch.com",
+      "category": "people_search",
+      "parent": "PeopleConnect",
+      "priority": 2,
+      "opt_out_url": "https://www.ussearch.com/opt-out/",
+      "method": "web_form",
+      "needs": [
+        "email_verification"
+      ],
+      "typical_days": 7,
+      "notes": "PeopleConnect brand.",
+      "check": {
+        "last_checked": "2026-11-28",
+        "http_status": 200,
+        "final_domain": "suppression.peopleconnect.us",
+        "verdict": "ok"
+      },
+      "redirects_to": "peopleconnect.us"
+    },
+    {
+      "id": "zabasearch",
+      "name": "ZabaSearch",
+      "domain": "zabasearch.com",
+      "category": "people_search",
+      "parent": "PeopleConnect",
+      "priority": 2,
+      "opt_out_url": "https://www.zabasearch.com/block_records/",
+      "method": "web_form",
+      "needs": [
+        "email_verification"
+      ],
+      "typical_days": 7,
+      "notes": "PeopleConnect brand.",
+      "check": {
+        "last_checked": "2026-11-28",
+        "http_status": 403,
+        "final_domain": "www.zabasearch.com",
+        "verdict": "bot_blocked"
+      },
+      "redirects_to": "peopleconnect.us"
+    },
+    {
+      "id": "mylife",
+      "name": "MyLife",
+      "domain": "mylife.com",
+      "category": "people_search",
+      "parent": null,
+      "priority": 1,
+      "opt_out_url": "https://www.mylife.com/ccpa/index.pubview",
+      "method": "web_form",
+      "needs": [
+        "email_verification"
+      ],
+      "typical_days": 10,
+      "notes": "Known for aggressive upsells; never pay. If the form fails, use the generic deletion request to its published privacy contact.",
+      "check": {
+        "last_checked": "2026-11-28",
+        "http_status": 403,
+        "final_domain": "www.mylife.com",
+        "verdict": "bot_blocked"
+      }
+    },
+    {
+      "id": "radaris",
+      "name": "Radaris",
+      "domain": "radaris.com",
+      "category": "people_search",
+      "parent": null,
+      "priority": 1,
+      "opt_out_url": "https://radaris.com/control/privacy",
+      "method": "web_form",
+      "needs": [
+        "listing_url",
+        "email_verification"
+      ],
+      "typical_days": 2,
+      "notes": "May push account creation; ask the user before creating one.",
+      "check": {
+        "last_checked": "2026-11-28",
+        "http_status": 403,
+        "final_domain": "radaris.com",
+        "verdict": "bot_blocked"
+      }
+    },
+    {
+      "id": "peoplefinders",
+      "name": "PeopleFinders",
+      "domain": "peoplefinders.com",
+      "category": "people_search",
+      "parent": null,
+      "priority": 1,
+      "opt_out_url": "https://www.peoplefinders.com/opt-out",
+      "method": "web_form",
+      "needs": [
+        "email_verification"
+      ],
+      "typical_days": 3,
+      "notes": "",
+      "check": {
+        "last_checked": "2026-11-28",
+        "http_status": 403,
+        "final_domain": "www.peoplefinders.com",
+        "verdict": "bot_blocked"
+      }
+    },
+    {
+      "id": "fastpeoplesearch",
+      "name": "FastPeopleSearch",
+      "domain": "fastpeoplesearch.com",
+      "category": "people_search",
+      "parent": null,
+      "priority": 1,
+      "opt_out_url": "https://www.fastpeoplesearch.com/removal",
+      "method": "web_form",
+      "needs": [
+        "listing_url",
+        "captcha"
+      ],
+      "typical_days": 3,
+      "notes": "CAPTCHA: hand to the user.",
+      "check": {
+        "last_checked": "2026-11-28",
+        "http_status": 403,
+        "final_domain": "www.fastpeoplesearch.com",
+        "verdict": "bot_blocked"
+      }
+    },
+    {
+      "id": "truepeoplesearch",
+      "name": "TruePeopleSearch",
+      "domain": "truepeoplesearch.com",
+      "category": "people_search",
+      "parent": null,
+      "priority": 1,
+      "opt_out_url": "https://www.truepeoplesearch.com/removal",
+      "method": "web_form",
+      "needs": [
+        "listing_url",
+        "captcha"
+      ],
+      "typical_days": 3,
+      "notes": "CAPTCHA: hand to the user.",
+      "check": {
+        "last_checked": "2026-11-28",
+        "http_status": 403,
+        "final_domain": "www.truepeoplesearch.com",
+        "verdict": "bot_blocked"
+      }
+    },
+    {
+      "id": "thatsthem",
+      "name": "That's Them",
+      "domain": "thatsthem.com",
+      "category": "people_search",
+      "parent": null,
+      "priority": 2,
+      "opt_out_url": "https://thatsthem.com/optout",
+      "method": "web_form",
+      "needs": [
+        "captcha"
+      ],
+      "typical_days": 7,
+      "notes": "",
+      "check": {
+        "last_checked": "2026-11-28",
+        "http_status": 403,
+        "final_domain": "thatsthem.com",
+        "verdict": "bot_blocked"
+      }
+    },
+    {
+      "id": "usphonebook",
+      "name": "USPhonebook",
+      "domain": "usphonebook.com",
+      "category": "people_search",
+      "parent": null,
+      "priority": 2,
+      "opt_out_url": "https://www.usphonebook.com/opt-out",
+      "method": "web_form",
+      "needs": [
+        "listing_url"
+      ],
+      "typical_days": 2,
+      "notes": "Matches on phone number.",
+      "check": {
+        "last_checked": "2026-11-28",
+        "http_status": 403,
+        "final_domain": "www.usphonebook.com",
+        "verdict": "bot_blocked"
+      }
+    },
+    {
+      "id": "peekyou",
+      "name": "PeekYou",
+      "domain": "peekyou.com",
+      "category": "people_search",
+      "parent": null,
+      "priority": 2,
+      "opt_out_url": "https://www.peekyou.com/about/contact/optout/",
+      "method": "web_form",
+      "needs": [
+        "listing_url",
+        "email_verification"
+      ],
+      "typical_days": 7,
+      "notes": "",
+      "check": {
+        "last_checked": "2026-11-28",
+        "http_status": 200,
+        "final_domain": "www.peekyou.com",
+        "verdict": "ok"
+      }
+    },
+    {
+      "id": "nuwber",
+      "name": "Nuwber",
+      "domain": "nuwber.com",
+      "category": "people_search",
+      "parent": null,
+      "priority": 2,
+      "opt_out_url": "https://nuwber.com/removal/link",
+      "method": "web_form",
+      "needs": [
+        "listing_url",
+        "email_verification"
+      ],
+      "typical_days": 2,
+      "notes": "",
+      "check": {
+        "last_checked": "2026-11-28",
+        "http_status": 403,
+        "final_domain": "nuwber.com",
+        "verdict": "bot_blocked"
+      }
+    },
+    {
+      "id": "checkpeople",
+      "name": "CheckPeople",
+      "domain": "checkpeople.com",
+      "category": "people_search",
+      "parent": null,
+      "priority": 2,
+      "opt_out_url": "https://checkpeople.com/opt-out",
+      "method": "web_form",
+      "needs": [
+        "email_verification"
+      ],
+      "typical_days": 7,
+      "notes": "",
+      "check": {
+        "last_checked": "2026-11-28",
+        "http_status": 200,
+        "final_domain": "checkpeople.com",
+        "verdict": "ok"
+      }
+    },
+    {
+      "id": "searchpeoplefree",
+      "name": "SearchPeopleFree",
+      "domain": "searchpeoplefree.com",
+      "category": "people_search",
+      "parent": null,
+      "priority": 2,
+      "opt_out_url": "https://www.searchpeoplefree.com/opt-out",
+      "method": "web_form",
+      "needs": [
+        "listing_url",
+        "email_verification"
+      ],
+      "typical_days": 3,
+      "notes": "",
+      "check": {
+        "last_checked": "2026-11-28",
+        "http_status": 200,
+        "final_domain": "www.searchpeoplefree.com",
+        "verdict": "ok"
+      }
+    },
+    {
+      "id": "clustrmaps",
+      "name": "ClustrMaps",
+      "domain": "clustrmaps.com",
+      "category": "people_search",
+      "parent": null,
+      "priority": 2,
+      "opt_out_url": "https://clustrmaps.com/bl/opt-out",
+      "method": "web_form",
+      "needs": [
+        "listing_url"
+      ],
+      "typical_days": 3,
+      "notes": "Page did not answer an automated check on 2026-11-28; confirm it loads in a browser before use.",
+      "check": {
+        "last_checked": "2026-11-28",
+        "http_status": null,
+        "final_domain": null,
+        "verdict": "unreachable"
+      }
+    },
+    {
+      "id": "peoplesearchnow",
+      "name": "PeopleSearchNow",
+      "domain": "peoplesearchnow.com",
+      "category": "people_search",
+      "parent": null,
+      "priority": 2,
+      "opt_out_url": "https://www.peoplesearchnow.com/opt-out",
+      "method": "web_form",
+      "needs": [
+        "listing_url",
+        "captcha"
+      ],
+      "typical_days": 3,
+      "notes": "",
+      "check": {
+        "last_checked": "2026-11-28",
+        "http_status": 403,
+        "final_domain": "www.peoplesearchnow.com",
+        "verdict": "bot_blocked"
+      }
+    },
+    {
+      "id": "advancedbackgroundchecks",
+      "name": "Advanced Background Checks",
+      "domain": "advancedbackgroundchecks.com",
+      "category": "people_search",
+      "parent": null,
+      "priority": 2,
+      "opt_out_url": "https://www.advancedbackgroundchecks.com/opt-out",
+      "method": "web_form",
+      "needs": [
+        "listing_url",
+        "captcha"
+      ],
+      "typical_days": 3,
+      "notes": "",
+      "check": {
+        "last_checked": "2026-11-28",
+        "http_status": 200,
+        "final_domain": "www.advancedbackgroundchecks.com",
+        "verdict": "ok"
+      }
+    },
+    {
+      "id": "cyberbackgroundchecks",
+      "name": "CyberBackgroundChecks",
+      "domain": "cyberbackgroundchecks.com",
+      "category": "people_search",
+      "parent": null,
+      "priority": 2,
+      "opt_out_url": "https://www.cyberbackgroundchecks.com/removal",
+      "method": "web_form",
+      "needs": [
+        "listing_url",
+        "captcha"
+      ],
+      "typical_days": 3,
+      "notes": "",
+      "check": {
+        "last_checked": "2026-11-28",
+        "http_status": 403,
+        "final_domain": "www.cyberbackgroundchecks.com",
+        "verdict": "bot_blocked"
+      }
+    },
+    {
+      "id": "smartbackgroundchecks",
+      "name": "Smart Background Checks",
+      "domain": "smartbackgroundchecks.com",
+      "category": "people_search",
+      "parent": null,
+      "priority": 3,
+      "opt_out_url": "https://www.smartbackgroundchecks.com/optout",
+      "method": "web_form",
+      "needs": [
+        "listing_url"
+      ],
+      "typical_days": 3,
+      "notes": "",
+      "check": {
+        "last_checked": "2026-11-28",
+        "http_status": 200,
+        "final_domain": "www.smartbackgroundchecks.com",
+        "verdict": "ok"
+      }
+    },
+    {
+      "id": "familytreenow",
+      "name": "FamilyTreeNow",
+      "domain": "familytreenow.com",
+      "category": "people_search",
+      "parent": null,
+      "priority": 2,
+      "opt_out_url": "https://www.familytreenow.com/optout",
+      "method": "web_form",
+      "needs": [
+        "listing_url",
+        "email_verification"
+      ],
+      "typical_days": 2,
+      "notes": "Shows relatives; only the user's own record is removed.",
+      "check": {
+        "last_checked": "2026-11-28",
+        "http_status": 403,
+        "final_domain": "www.familytreenow.com",
+        "verdict": "bot_blocked"
+      }
+    },
+    {
+      "id": "infotracer",
+      "name": "InfoTracer",
+      "domain": "infotracer.com",
+      "category": "people_search",
+      "parent": null,
+      "priority": 3,
+      "opt_out_url": "https://infotracer.com/optout/",
+      "method": "web_form",
+      "needs": [
+        "email_verification"
+      ],
+      "typical_days": 7,
+      "notes": "",
+      "check": {
+        "last_checked": "2026-11-28",
+        "http_status": 200,
+        "final_domain": "infotracer.com",
+        "verdict": "ok"
+      }
+    },
+    {
+      "id": "spydialer",
+      "name": "Spy Dialer",
+      "domain": "spydialer.com",
+      "category": "people_search",
+      "parent": null,
+      "priority": 3,
+      "opt_out_url": "https://www.spydialer.com/optout.aspx",
+      "method": "web_form",
+      "needs": [
+        "phone"
+      ],
+      "typical_days": 3,
+      "notes": "Matches on phone number.",
+      "check": {
+        "last_checked": "2026-11-28",
+        "http_status": 200,
+        "final_domain": "www.spydialer.com",
+        "verdict": "ok"
+      }
+    },
+    {
+      "id": "neighborreport",
+      "name": "Neighbor.report",
+      "domain": "neighbor.report",
+      "category": "people_search",
+      "parent": null,
+      "priority": 3,
+      "opt_out_url": "https://neighbor.report/remove",
+      "method": "web_form",
+      "needs": [
+        "listing_url"
+      ],
+      "typical_days": 3,
+      "notes": "",
+      "check": {
+        "last_checked": "2026-11-28",
+        "http_status": 403,
+        "final_domain": "neighbor.report",
+        "verdict": "bot_blocked"
+      }
+    },
+    {
+      "id": "usapeoplesearch",
+      "name": "USA People Search",
+      "domain": "usa-people-search.com",
+      "category": "people_search",
+      "parent": null,
+      "priority": 3,
+      "opt_out_url": "https://www.usa-people-search.com/manage",
+      "method": "web_form",
+      "needs": [
+        "listing_url"
+      ],
+      "typical_days": 3,
+      "notes": "",
+      "check": {
+        "last_checked": "2026-11-28",
+        "http_status": 200,
+        "final_domain": "www.usa-people-search.com",
+        "verdict": "ok"
+      }
+    },
+    {
+      "id": "acxiom",
+      "name": "Acxiom",
+      "domain": "acxiom.com",
+      "category": "marketing_broker",
+      "parent": null,
+      "priority": 1,
+      "opt_out_url": "https://isapps.acxiom.com/optout/optout.aspx",
+      "method": "web_form",
+      "needs": [
+        "email_verification"
+      ],
+      "typical_days": 30,
+      "notes": "Large marketing data broker. Also send a state-law deletion request where the law applies.",
+      "check": {
+        "last_checked": "2026-11-28",
+        "http_status": 200,
+        "final_domain": "isapps.acxiom.com",
+        "verdict": "ok"
+      }
+    },
+    {
+      "id": "epsilon",
+      "name": "Epsilon",
+      "domain": "epsilon.com",
+      "category": "marketing_broker",
+      "parent": null,
+      "priority": 1,
+      "opt_out_url": "https://legal.epsilon.com/dsr/",
+      "method": "web_form",
+      "needs": [
+        "email_verification"
+      ],
+      "typical_days": 45,
+      "notes": "Marketing data broker. Supports deletion and opt-out requests.",
+      "check": {
+        "last_checked": "2026-11-28",
+        "http_status": 200,
+        "final_domain": "legal.epsilon.com",
+        "verdict": "ok"
+      }
+    },
+    {
+      "id": "lexisnexis",
+      "name": "LexisNexis Risk Solutions",
+      "domain": "lexisnexis.com",
+      "category": "risk_broker",
+      "parent": null,
+      "priority": 2,
+      "opt_out_url": "https://optout.lexisnexis.com/",
+      "method": "web_form",
+      "needs": [
+        "email_verification"
+      ],
+      "typical_days": 30,
+      "notes": "Opt-out is limited by law for some data (credit, fraud, insurance). Never upload an ID; if asked, stop and tell the user.",
+      "check": {
+        "last_checked": "2026-11-28",
+        "http_status": 200,
+        "final_domain": "consumer.risk.lexisnexis.com",
+        "verdict": "ok"
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+name: check
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node scripts/build-csv.mjs --check
+      - run: node -e "JSON.parse(require('fs').readFileSync('examples/sample-run/state.json'))"
+      - run: sh scripts/privacy-scan.sh
