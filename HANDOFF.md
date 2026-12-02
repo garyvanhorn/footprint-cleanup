@@ -2,11 +2,11 @@
 
 ## Now
 - v1 built 2026-11-28: Claude Code skill, plain prompt, monthly rescan prompt, 39-entry broker list (JSON + CSV), 10 legal request templates, state templates, made-up sample run, MIT license, CONTRIBUTING, CI (CSV freshness + privacy scan).
-- Repo is private: https://github.com/garyvanhorn/footprint-cleanup
+- 2026-12-01: repo made public at Gary's word (privacy scan clean first): https://github.com/garyvanhorn/footprint-cleanup
 - Broker link check 2026-11-28: 23 of 39 opt-out pages load on their own domain, 15 sit behind bot protection (403; load in a normal browser), 1 (ClustrMaps) did not answer.
 
 ## Needs Gary
-- Make the repo public (publishing; your call): https://github.com/garyvanhorn/footprint-cleanup/settings
+- (none)
 
 ## Next
 - Hand-check the 15 bot-blocked opt-out pages and ClustrMaps in a real browser; record dates in brokers.json notes.
